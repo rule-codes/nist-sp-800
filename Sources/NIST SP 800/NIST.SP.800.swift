@@ -1,5 +1,5 @@
 public import NIST_SP
 
 extension NIST.SP {
-    @frozen public enum `800` {}
+    public enum `800` {}
 }
